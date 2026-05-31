@@ -19,8 +19,8 @@ A modern mini social media web application inspired by Facebook, built with Reac
 * **Styling:** CSS / Tailwind / Bootstrap *(update according to your project)*
 * **Routing:** React Router
 * **State Management:** Context API / Redux *(if used)*
-* **Backend:** *(Add backend tech if available)*
-* **Database:** *(Add database if available)*
+* **Backend:** *Oracle SQL*
+* **Database:** *Locally stored and used on a temp user*
 
 ## 📂 Project Structure
 
